@@ -27,13 +27,7 @@ OrionHex is my personal engineering environment for hosting applications, develo
 
 I develop and operate a custom control plane that combines workload inventory, distributed telemetry, topology views, historical data, and controlled operations in a unified interface.
 
-| Infrastructure overview | Scale |
-| --- | ---: |
-| Infrastructure nodes | 6 |
-| Running containers | 90+ |
-| Active non-development Docker Compose deployments | 20+ |
-
-*Scale based on a December 2026 operational snapshot. Container counts include supporting and development workloads.*
+![OrionHex infrastructure overview](https://mat-ko.com/assets/orionhex-infrastructure.svg)
 
 **Engineering highlights**
 
@@ -42,10 +36,6 @@ I develop and operate a custom control plane that combines workload inventory, d
 - Repeatable deployment and rollback workflows.
 - Automated Control Plane backups with isolated restore validation.
 - Integrated monitoring, observability, and infrastructure management.
-
-<!-- Optional: after the privacy-reviewed dashboard is deployed and verified, replace the infrastructure overview table and its snapshot note with this image. Do not publish live operational state or detailed inventory.
-![OrionHex infrastructure overview](https://mat-ko.com/assets/orionhex-infrastructure.svg)
--->
 
 ## Technology stack
 
