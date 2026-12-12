@@ -1,10 +1,10 @@
 # Hi, I'm Matej Ponik
 
-**Full-stack & Platform Developer | Software Architecture, Automation & Infrastructure**
+**Full-stack & Platform Developer | Web Applications, Automation & Infrastructure**
 
-I design, build, and operate software — from web applications and APIs to data pipelines, databases, and self-hosted infrastructure.
+I design, build, and operate software — from web applications and APIs to data pipelines, databases, and self-hosted infrastructure. I'm studying Information Technology at Brno University of Technology (FIT VUT) and working on commercial and independent software projects.
 
-I'm studying Information Technology at Brno University of Technology (FIT VUT) and working on commercial and independent software projects. My workflow combines AI-assisted implementation with architecture decisions, code review, testing, and operational verification.
+My engineering workflow combines architecture decisions, AI-assisted development, code review, testing, and operational verification.
 
 [Portfolio](https://mat-ko.com/) · [Contact](mailto:matko.work@proton.me)
 
@@ -12,52 +12,39 @@ I'm studying Information Technology at Brno University of Technology (FIT VUT) a
 
 | Project | Description |
 | --- | --- |
-| **MicrocapsEngine** | Financial data platform for market data collection, processing, analysis, and strategy research. |
-| **OrionHex Control Plane** | Custom operations platform for infrastructure management, telemetry, topology, and recovery workflows. |
-| **Proxiron** | Commercial website developed for a Belgian company. |
+| **Financial data platform** | Commercial software for market data collection, processing, analysis, and strategy research. |
+| **OrionHex Control Plane** | Custom infrastructure management platform integrating telemetry, topology, and recovery workflows. |
+| **Commercial website** | Website developed for a Belgian company. |
 | **JoyBind** | Application for managing joystick and cockpit bindings. |
 | **Buzzer** | Multiplayer web-based quiz application. |
 | **Personal portfolio** | [mat-ko.com](https://mat-ko.com/) |
 
-Most of my commercial and infrastructure code is maintained in private repositories across GitHub and my self-hosted Gitea instance.
+Most commercial and infrastructure source code is maintained in private repositories.
 
 ## OrionHex — Self-hosted infrastructure
 
-I build and operate a personal infrastructure environment spanning Linux servers, a development workstation, shared storage, and a cloud VM.
+OrionHex is my personal engineering environment for hosting applications, development services, databases, and automated operational workflows across multiple systems.
 
-My custom OrionHex Control Plane combines device identity, workload inventory, live telemetry, network topology, historical data, and controlled operational workflows. It uses C#/.NET, React/TypeScript, Python agents, PostgreSQL, Parquet, and DuckDB, alongside existing observability tools.
+I develop and operate a custom control plane that combines workload inventory, distributed telemetry, topology views, historical data, and controlled operations in a unified interface.
 
-| Infrastructure snapshot — 12 December 2026 | Value |
+| Infrastructure overview | Scale |
 | --- | ---: |
-| Infrastructure nodes | 6 (5 physical devices + 1 cloud VM) |
-| Nominal physical CPU capacity | 26 cores / 46 hardware threads |
-| Nominal RAM, including VM allocation | 110 GiB |
-| Internal SSD raw capacity | 5.76 TB |
-| NAS filesystem capacity | 5.75 TB |
-| Running containers | 96 |
-| Active non-development Compose deployments | 20+ |
-| Identified application/platform groups | 23+ |
-| Linux telemetry agents | 5 |
-| Health checks / Prometheus targets | 26 / 8 |
+| Infrastructure nodes | 6 |
+| Running containers | 90+ |
+| Active non-development Docker Compose deployments | 20+ |
 
-**Reliability & recovery**
+*Scale based on a December 2026 operational snapshot. Container counts include supporting and development workloads.*
 
-- Signed agent packages, buffered telemetry, retry, replay, and deduplication.
-- Repeatable deployment and rollback tooling.
-- Automated Control Plane backups and isolated restore validation.
-- Latest recorded restore validation: **167 database tables and 100 Parquet parts checked in 24m 28s**.
+**Engineering highlights**
 
-Selected monitoring checks:
+- Custom management platform built with .NET, React, TypeScript, and Python.
+- Resilient telemetry processing with buffering, retry, replay, and deduplication.
+- Repeatable deployment and rollback workflows.
+- Automated Control Plane backups with isolated restore validation.
+- Integrated monitoring, observability, and infrastructure management.
 
-| Check | 30-day success ratio | 90-day success ratio |
-| --- | ---: | ---: |
-| Personal website | 99.98% | 99.61% |
-| Git hosting | 99.96% | 99.60% |
-
-<sub>Figures are a dated operational snapshot. Container totals include supporting and development workloads; they are not counts of applications I authored. Monitoring ratios represent successful completed checks, not wall-clock availability or an infrastructure-wide SLA. Restore validation covers the Control Plane backup, not full-estate disaster recovery.</sub>
-
-<!-- Optional: uncomment after the public metrics graphic is deployed and verified.
-![OrionHex infrastructure metrics](https://mat-ko.com/assets/orionhex-infrastructure.svg)
+<!-- Optional: after the privacy-reviewed dashboard is deployed and verified, replace the infrastructure overview table and its snapshot note with this image. Do not publish live operational state or detailed inventory.
+![OrionHex infrastructure overview](https://mat-ko.com/assets/orionhex-infrastructure.svg)
 -->
 
 ## Technology stack
@@ -69,7 +56,7 @@ Selected monitoring checks:
 
 ## Development activity
 
-I maintain projects across GitHub and my independently hosted Gitea instance, without repository mirroring between them.
+Alongside GitHub, I maintain projects in a self-hosted Git environment.
 
 ![Self-hosted Gitea contribution activity](https://mat-ko.com/assets/gitea-activity.svg)
 
